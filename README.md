@@ -1,157 +1,118 @@
-# Generative AI
+<p align="center">
+    <img src="public/assets/resources/latentbox-logo.svg" width="100">
+</p>
 
-Welcome to the Google Cloud [Generative AI](https://cloud.google.com/ai/generative-ai) repository.
+<h1 align="center">Latent Box (WIP!)</h1>
 
-<!-- markdownlint-disable MD033 -->
+<p align="center">
+    A collection of awesome-lists for AI, creativity and art. AI、创意和艺术领域的精选合集。
+</p>
 
-<a href="gemini"><img src="https://lh3.googleusercontent.com/eDr6pYKs1tT0iK0nt3pPhvVlP2Wn96fbGqbWgBAARRZ7isej037g_tWobjV8zQkxOsWzJuEH8p-fksczXUOeqxGZZIo_HUCdkn8q-a4fuwATD7Q9Xrs=w2456-l100-sg-rj-c0xffffff" style="width:35em" alt="Welcome to the Gemini era"></a>
+<p align="center">
+  <samp>
+    <a href="https://latentbox.com" target="_blank">latentbox.com</a> .
+    <a href="https://twitter.com/latent_box" target="_blank">X</a> .
+    <a href="https://discord.gg/V9CNuqYfte" target="_blank">Discord</a> .
+    <a href="https://www.xiaohongshu.com/user/profile/660223ac000000000b00f2ce" target="_blank">小红书</a>
+  </samp>
+</p>
 
-This repository contains notebooks, code samples, sample apps, and other resources that demonstrate how to use, develop and manage generative AI workflows using [Generative AI on Google Cloud](https://cloud.google.com/ai/generative-ai), powered by [Vertex AI](https://cloud.google.com/vertex-ai).
+## Introduction
 
-For more Vertex AI samples, please visit the [Vertex AI samples GitHub repository](https://github.com/GoogleCloudPlatform/vertex-ai-samples/).
+Latent Box is a reinvented resource site, maintained by Latent Cat. Why are we doing this? We have a few pursuits:
 
-## Using this repository
+- <b>Bridging the information gap with high-quality content.</b><br />
+  We don't need another search engine, a massive collection of websites and products, or complex automation, retrieval, and user systems - because no one will look at those. We hope that when we curate a thousand sites, a hundred of them will be genuinely good things that users will open, try, and remember.
 
-[![Applied AI Summit: The cloud toolkit for generative AI](https://img.youtube.com/vi/xT7WW2SKLfE/hqdefault.jpg)](https://www.youtube.com/watch?v=xT7WW2SKLfE)
+- <b>Promoting diversity and interdisciplinary collaboration as much as possible.</b><br />
+  We believe that a good product, good technology, and a good team involve a broad range of disciplinary knowledge and professional skills. We hope that this collection can cover as many creative fields as possible. Therefore, it is suitable for those who are equally enthusiastic about breaking through themselves.
 
+- <b>Maintaining updates and engaging in community co-creation.</b><br />
+  Keeping updates is challenging, and the community will be our motivation to persist. Therefore, we have open-sourced the entire website on GitHub and established Twitter and Xiaohongshu accounts, as well as Discord and WeChat groups. You can share content with us on any platform and directly submit pull requests on GitHub, add contributor names. Besides, your every 'like' will be our greatest encouragement.
+
+This is the original intention of setting up Latent Box, and we hope to bring some help to everyone!
+
+## 介绍
+
+Latent Box 是一个重新构想的聚合站，由 Latent Cat 组织维护。为什么要做这件事情？我们有下面几个小小的追求：
+
+- <b>通过高质量的内容抹平信息差。</b><br />
+  我们不需要另一个搜索引擎、收录大量的网站、产品，配置复杂的自动化、检索和用户系统——因为那根本没人会看。我希望当我们收录一千个站点时，其中的一百个都是用户会打开试试并记住的、真正好的东西。
+
+- <b>尽可能多元、跨界。</b><br />
+  我们认为一个好的产品、好的技术、好的团队，所涉及的学科知识、专业技能都是非常宽广的，希望这份合集能涵盖尽可能多的创意领域。因此，它适合同样热衷于突破自我的你。
+
+- <b>保持更新、社区共创。</b><br />
+  保持更新非常难，社区会是我们坚持下去的动力。所以，我们在 GitHub 开源了整个网站，并建立了 Twitter、小红书账号，和 Discord、微信群。你可以在任何一个平台与我们分享内容，并可以直接在 GitHub 上提交 pull requests、添加贡献者名字。除此之外，你的每次点赞都会是对我们最大的鼓励。
+
+这就我们设立 Latent Box 的初心，希望能给大家带来一点帮助！
+
+## Contributors
+
+<!-- ALL-CONTRIBUTORS-LIST:START - Do not remove or modify this section -->
+<!-- prettier-ignore-start -->
+<!-- markdownlint-disable -->
 <table>
-  <tr>
-    <th></th>
-    <th style="text-align: center;">Description</th>
-  </tr>
-  <tr>
-    <td>
-      <img src="https://storage.googleapis.com/github-repo/img/gemini/Spark__Gradient_Alpha_100px.gif" width="45px" alt="Gemini">
-      <br>
-      <a href="gemini/"><code>gemini/</code></a>
-    </td>
-    <td>
-      Discover Gemini through starter notebooks, use cases, function calling, sample apps, and more.
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <img src="https://www.gstatic.com/images/branding/gcpiconscolors/service_discovery/v1/24px.svg" width="40px" alt="Search">
-      <br>
-      <a href="search/"><code>search/</code></a>
-    </td>
-    <td>Use this folder if you're interested in using <a href="https://cloud.google.com/enterprise-search">Vertex AI Search</a>, a Google-managed solution to help you rapidly build search engines for websites and across enterprise data. (Formerly known as Enterprise Search on Generative AI App Builder)</td>
-  </tr>
-  <tr>
-    <td>
-      <img src="https://fonts.gstatic.com/s/i/short-term/release/googlesymbols/nature_people/default/40px.svg" alt="RAG Grounding">
-      <br>
-      <a href="rag-grounding/"><code>rag-grounding/</code></a>
-    </td>
-    <td>Use this folder for information on Retrieval Augmented Generation (RAG) and Grounding with Vertex AI. This is an index of notebooks and samples across other directories focused on this topic.</td>
-  </tr>
-  <tr>
-    <td>
-      <img src="https://www.gstatic.com/images/branding/gcpiconscolors/dialogflow_cx/v1/24px.svg" width="40px" alt="Conversation">
-      <br>
-      <a href="conversation/"><code>conversation/</code></a>
-    </td>
-    <td>Use this folder if you're interested in using <a href="https://cloud.google.com/generative-ai-app-builder">Vertex AI Conversation</a>, a Google-managed solution to help you rapidly build chat bots for websites and across enterprise data. (Formerly known as Chat Apps on Generative AI App Builder)</td>
-  </tr>
-  <tr>
-    <td>
-      <img src="https://fonts.gstatic.com/s/i/short-term/release/googlesymbols/edit_note/default/40px.svg" alt="Language">
-      <br>
-      <a href="language/"><code>language/</code></a>
-    </td>
-    <td>
-      Use this folder if you're interested in building your own solutions from scratch using Google's language foundation models (Vertex AI PaLM API).
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <img src="https://fonts.gstatic.com/s/i/short-term/release/googlesymbols/image/default/40px.svg" alt="Vision">
-      <br>
-      <a href="vision/"><code>vision/</code></a>
-    </td>
-    <td>
-      Use this folder if you're interested in building your own solutions from scratch using features from Imagen on Vertex AI (Vertex AI Imagen API).
-      These are the features that Imagen on Vertex AI offers:
-      <ul>
-        <li>Image generation</li>
-        <li>Image editing</li>
-        <li>Visual captioning</li>
-        <li>Visual question answering</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <img src="https://fonts.gstatic.com/s/i/short-term/release/googlesymbols/mic/default/40px.svg" alt="Speech">
-      <br>
-      <a href="audio/"><code>audio/</code></a>
-    </td>
-    <td>
-      Use this folder if you're interested in building your own solutions from scratch using features from Chirp, a version of Google's Universal Speech Model (USM) on Vertex AI (Vertex AI Chirp API).
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <img src="https://fonts.gstatic.com/s/i/short-term/release/googlesymbols/build/default/40px.svg" alt="Setup Env">
-      <br>
-      <a href="setup-env/"><code>setup-env/</code></a>
-    </td>
-    <td>Instructions on how to set up Google Cloud, the Vertex AI Python SDK, and notebook environments on Google Colab and Vertex AI Workbench.</td>
-  </tr>
-  <tr>
-    <td>
-      <img src="https://fonts.gstatic.com/s/i/short-term/release/googlesymbols/media_link/default/40px.svg" alt="Resources">
-      <br>
-      <a href="RESOURCES.md"><code>RESOURCES.md</code></a>
-    </td>
-    <td>Learning resources (e.g. blogs, YouTube playlists) about Generative AI on Google Cloud</td>
-  </tr>
+  <tbody>
+    <tr>
+      <td align="center" valign="top" width="14.28%"><a href="https://troyni.com"><img src="https://avatars.githubusercontent.com/u/55932704?v=4" width="100px;" alt=""/><br /><sub><b>Troy Ni</b></sub></a></td>
+      <td align="center" valign="top" width="14.28%"><a href="https://github.com/CPunisher"><img src="https://avatars.githubusercontent.com/u/8509934?v=4" width="100px;" alt=""/><br /><sub><b>cpunisher</b></sub></a></td>
+      <td align="center" valign="top" width="14.28%"><a href="https://github.com/chenbaiyujason"><img src="https://avatars.githubusercontent.com/u/55756122?v=4" width="100px;" alt=""/><br /><sub><b>shichen</b></sub></a></td>
+      <td align="center" valign="top" width="14.28%"><a href="https://github.com/zheishei"><img src="https://avatars.githubusercontent.com/u/98081036?v=4" width="100px;" alt=""/><br /><sub><b>Chang</b></sub></a></td>
+      <td align="center" valign="top" width="14.28%"><a href="https://github.com/SuiyuanV"><img src="https://avatars.githubusercontent.com/u/142250122?v=4" width="100px;" alt=""/><br /><sub><b>SuiyuanV</b></sub></a></td>
+      <td align="center" valign="top" width="14.28%"><a href="https://github.com/Zhaohan-Wang"><img src="https://avatars.githubusercontent.com/u/48054435?v=4" width="100px;" alt=""/><br /><sub><b>Zhaohan Wang</b></sub></a></td>
+      <td align="center" valign="top" width="14.28%"><a href="https://github.com/jw782cn"><img src="https://avatars.githubusercontent.com/u/45711839?v=4" width="100px;" alt=""/><br /><sub><b>chty627</b></sub></a></td>
+    </tr>
+    <tr>
+      <td align="center" valign="top" width="14.28%"><a href="https://github.com/LIUXIN52534"><img src="https://avatars.githubusercontent.com/u/75652238?v=4" width="100px;" alt=""/><br /><sub><b>Stefano</b></sub></a></td>
+      <td align="center" valign="top" width="14.28%"><a href="https://github.com/HiMrHOW"><img src="https://avatars.githubusercontent.com/u/85627933?v=4" width="100px;" alt=""/><br /><sub><b>MrHOW</b></sub></a></td>
+      <td align="center" valign="top" width="14.28%"><a href="https://chenmudw.zcool.com.cn"><img src="https://avatars.githubusercontent.com/u/68949228?v=4" width="100px;" alt=""/><br /><sub><b>枯白子</b></sub></a></td>
+      <td align="center" valign="top" width="14.28%"><a href="https://github.com/gogodecay"><img src="https://avatars.githubusercontent.com/u/121620462?v=4" width="100px;" alt=""/><br /><sub><b>JOJOZ</b></sub></a></td>
+      <td align="center" valign="top" width="14.28%"><a href="https://avantcontra.com"><img src="https://avatars.githubusercontent.com/u/659937?v=4" width="100px;" alt=""/><br /><sub><b>avantcontra</b></sub></a></td>
+      <td align="center" valign="top" width="14.28%"><a href="https://luosiallen.github.io"><img src="https://avatars.githubusercontent.com/u/47499850?v=4" width="100px;" alt=""/><br /><sub><b>Simian Luo</b></sub></a></td>
+      <td align="center" valign="top" width="14.28%"><a href="http://haofanwang.github.io"><img src="https://avatars.githubusercontent.com/u/18741068?v=4" width="100px;" alt=""/><br /><sub><b>Haofan Wang</b></sub></a></td>
+    </tr>
+    <tr>
+      <td align="center" valign="top" width="14.28%"><a href="https://github.com/op7418"><img src="https://avatars.githubusercontent.com/u/13505770?v=4" width="100px;" alt=""/><br /><sub><b>op7418</b></sub></a></td>
+      <td align="center" valign="top" width="14.28%"><a href="https://github.com/onemachi"><img src="https://avatars.githubusercontent.com/u/67481767?v=4" width="100px;" alt=""/><br /><sub><b>onemachi</b></sub></a></td>
+      <td align="center" valign="top" width="14.28%"><a href="https://github.com/ZHO-ZHO-ZHO"><img src="https://avatars.githubusercontent.com/u/140084057?v=4" width="100px;" alt=""/><br /><sub><b>ZHO-ZHO-ZHO</b></sub></a></td>
+      <td align="center" valign="top" width="14.28%"><a href="https://antfu.me"><img src="https://avatars.githubusercontent.com/u/11247099?v=4" width="100px;" alt=""/><br /><sub><b>Anthony Fu</b></sub></a></td>
+      <td align="center" valign="top" width="14.28%"><a href="https://jhuo.ca/"><img src="https://avatars.githubusercontent.com/u/561810?v=4" width="100px;" alt=""/><br /><sub><b>Ju Huo</b></sub></a></td>
+      <td align="center" valign="top" width="14.28%"><a href="https://github.com/Dango233"><img src="https://avatars.githubusercontent.com/u/15649295?v=4" width="100px;" alt=""/><br /><sub><b>Dango233</b></sub></a></td>
+      <td align="center" valign="top" width="14.28%"><a href="https://github.com/LonelyFellas"><img src="https://avatars.githubusercontent.com/u/38754760?v=4" width="100px;" alt=""/><br /><sub><b>Darwish</b></sub></a></td>
+    </tr>
+    <tr>
+      <td align="center" valign="top" width="14.28%"><a href="https://github.com/mog-"><img src="https://avatars.githubusercontent.com/u/3657219?v=4" width="100px;" alt=""/><br /><sub><b>Mog</b></sub></a></td>
+      <td align="center" valign="top" width="14.28%"><a href="https://github.com/vzhao-21"><img src="https://avatars.githubusercontent.com/u/61822573?v=4" width="100px;" alt=""/><br /><sub><b>LionelZ</b></sub></a></td>
+      <td align="center" valign="top" width="14.28%"><a href="https://github.com/Leozzz7988"><img src="https://avatars.githubusercontent.com/u/166421489?v=4" width="100px;" alt=""/><br /><sub><b>Leozzz7988</b></sub></a></td>
+      <td align="center" valign="top" width="14.28%"><a href="https://github.com/xiaohu2015"><img src="https://avatars.githubusercontent.com/u/16861194?v=4" width="100px;" alt=""/><br /><sub><b>Hu Ye</b></sub></a></td>
+      <td align="center" valign="top" width="14.28%"><a href="https://github.com/sdbds"><img src="https://avatars.githubusercontent.com/u/8085926?v=4" width="100px;" alt=""/><br /><sub><b>青龍聖者@bdsqlsz</b></sub></a></td>
+      <td align="center" valign="top" width="14.28%"><a href="https://github.com/headboxer"><img src="https://avatars.githubusercontent.com/u/45675810?v=4" width="100px;" alt=""/><br /><sub><b>Echo_Sculpture</b></sub></a></td>
+      <td align="center" valign="top" width="14.28%"><a href="https://github.com/iFurySt"><img src="https://avatars.githubusercontent.com/u/16201837?v=4" width="100px;" alt=""/><br /><sub><b>Leo</b></sub></a></td>
+    </tr>
+    <tr>
+      <td align="center" valign="top" width="14.28%"><a href="https://github.com/IDKiro"><img src="https://avatars.githubusercontent.com/u/24263261?v=4" width="100px;" alt=""/><br /><sub><b>IDKiro</b></sub></a></td>
+      <td align="center" valign="top" width="14.28%"><a href="http://chatidea.com"><img src="https://avatars.githubusercontent.com/u/166817217?v=4" width="100px;" alt=""/><br /><sub><b>Yangzehao</b></sub></a></td>
+      <td align="center" valign="top" width="14.28%"><a href="https://github.com/BbuBbuBe"><img src="https://avatars.githubusercontent.com/u/85188390?v=4" width="100px;" alt=""/><br /><sub><b>BbuBbu</b></sub></a></td>
+      <td align="center" valign="top" width="14.28%"><a href="https://github.com/RayJason"><img src="https://avatars.githubusercontent.com/u/15711610?v=4" width="100px;" alt=""/><br /><sub><b>RayJason</b></sub></a></td>
+    </tr>
+  </tbody>
 </table>
-<!-- markdownlint-enable MD033 -->
 
-## Related Repositories
+<!-- markdownlint-restore -->
+<!-- prettier-ignore-end -->
 
-- [Gemini Cookbook](https://github.com/google-gemini/cookbook/)
-- [Google Cloud Applied AI Engineering](https://github.com/GoogleCloudPlatform/applied-ai-engineering-samples)
-- [Generative AI for Marketing using Google Cloud](https://github.com/GoogleCloudPlatform/genai-for-marketing)
-- [Generative AI for Developer Productivity](https://github.com/GoogleCloudPlatform/genai-for-developers)
-- Vertex AI Core
-  - [Vertex AI Samples](https://github.com/GoogleCloudPlatform/vertex-ai-samples)
-  - [MLOps with Vertex AI](https://github.com/GoogleCloudPlatform/mlops-with-vertex-ai)
-  - [Developing NLP solutions with T5X and Vertex AI](https://github.com/GoogleCloudPlatform/t5x-on-vertex-ai)
-  - [AlphaFold batch inference with Vertex AI Pipelines](https://github.com/GoogleCloudPlatform/vertex-ai-alphafold-inference-pipeline)
-  - [Serving Spark ML models using Vertex AI](https://github.com/GoogleCloudPlatform/vertex-ai-spark-ml-serving)
-  - [Sensitive Data Protection (Cloud DLP) for Vertex AI Generative Models (PaLM2)](https://github.com/GoogleCloudPlatform/Sensitive-Data-Protection-for-Vertex-AI-PaLM2)
-- Conversational AI
-  - [Contact Center AI Samples](https://github.com/GoogleCloudPlatform/contact-center-ai-samples)
-  - [Reimagining Customer Experience 360](https://github.com/GoogleCloudPlatform/dialogflow-ccai-omnichannel)
-- Document AI
-  - [Document AI Samples](https://github.com/GoogleCloudPlatform/document-ai-samples)
-- Duet AI
-  - [Cymbal Superstore](https://github.com/GoogleCloudPlatform/cymbal-superstore)
-- Cloud Databases
-  - [Gen AI Databases Retrieval App](https://github.com/GoogleCloudPlatform/genai-databases-retrieval-app)
-- Other
-  - [ai-on-gke](https://github.com/GoogleCloudPlatform/ai-on-gke)
-  - [ai-infra-cluster-provisioning](https://github.com/GoogleCloudPlatform/ai-infra-cluster-provisioning)
-  - [solutions-genai-llm-workshop](https://github.com/GoogleCloudPlatform/solutions-genai-llm-workshop)
-  - [terraform-genai-doc-summarization](https://github.com/GoogleCloudPlatform/terraform-genai-doc-summarization)
-  - [terraform-genai-knowledge-base](https://github.com/GoogleCloudPlatform/terraform-genai-knowledge-base)
-  - [genai-product-catalog](https://github.com/GoogleCloudPlatform/genai-product-catalog)
-  - [solutionbuilder-terraform-genai-doc-summarization](https://github.com/GoogleCloudPlatform/solutionbuilder-terraform-genai-doc-summarization)
-  - [solutions-viai-edge-provisioning-configuration](https://github.com/GoogleCloudPlatform/solutions-viai-edge-provisioning-configuration)
-  - [mis-ai-accelerator](https://github.com/GoogleCloudPlatform/mis-ai-accelerator)
-  - [dataflow-opinion-analysis](https://github.com/GoogleCloudPlatform/dataflow-opinion-analysis)
-  - [genai-beyond-basics](https://github.com/meteatamel/genai-beyond-basics)
+<!-- ALL-CONTRIBUTORS-LIST:END -->
 
-## Contributing
+## License
 
-Contributions welcome! See the [Contributing Guide](https://github.com/GoogleCloudPlatform/generative-ai/blob/main/CONTRIBUTING.md).
+This work is licensed under a
+[Creative Commons Attribution-NonCommercial-NoDerivs 4.0 International License][cc-by-nc-nd].
 
-## Getting help
+[![CC BY-NC-ND 4.0][cc-by-nc-nd-image]][cc-by-nc-nd]
 
-Please use the [issues page](https://github.com/GoogleCloudPlatform/generative-ai/issues) to provide suggestions, feedback or submit a bug report.
+[cc-by-nc-nd]: http://creativecommons.org/licenses/by-nc-nd/4.0/
+[cc-by-nc-nd-image]: https://licensebuttons.net/l/by-nc-nd/4.0/88x31.png
+[cc-by-nc-nd-shield]: https://img.shields.io/badge/License-CC%20BY--NC--ND%204.0-lightgrey.svg
 
-## Disclaimer
-
-This repository itself is not an officially supported Google product. The code in this repository is for demonstrative purposes only.
+<img src="public/assets/resources/latentbox-hero.svg" width="100%">
